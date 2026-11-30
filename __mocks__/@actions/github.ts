@@ -1,3 +1,5 @@
+import { vi } from "vitest";
+
 export const context = {
   payload: {
     pull_request: {
@@ -16,11 +18,11 @@ export const context = {
 const mockApi = {
   rest: {
     issues: {
-      addLabels: jest.fn(),
-      removeLabel: jest.fn(),
+      addLabels: vi.fn(),
+      removeLabel: vi.fn(),
     },
     pulls: {
-      get: jest.fn().mockResolvedValue({
+      get: vi.fn().mockResolvedValue({
         data: {
           number: 123,
           title: "pr title",
@@ -28,15 +30,15 @@ const mockApi = {
       }),
       listFiles: {
         endpoint: {
-          merge: jest.fn().mockReturnValue({}),
+          merge: vi.fn().mockReturnValue({}),
         },
       },
     },
     repos: {
-      getContent: jest.fn(),
+      getContent: vi.fn(),
     },
   },
-  paginate: jest.fn(),
+  paginate: vi.fn(),
 };
 
-export const getOctokit = jest.fn().mockImplementation(() => mockApi);
+export const getOctokit = vi.fn().mockImplementation(() => mockApi);

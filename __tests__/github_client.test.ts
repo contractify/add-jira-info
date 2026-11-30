@@ -1,3 +1,4 @@
+import { beforeEach, describe, expect, it } from "vitest";
 import { GithubClient } from "../src/common/github_client";
 
 describe("basics", () => {
