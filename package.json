@@ -31,8 +31,8 @@
     "nock": "^15.0.7"
   },
   "devDependencies": {
-    "@babel/core": "^8.1.4",
-    "@babel/preset-env": "^8.1.4",
+    "@babel/core": "^8.1.5",
+    "@babel/preset-env": "^8.1.5",
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/minimatch": "^5.1.2",
