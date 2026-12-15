@@ -36,7 +36,7 @@
     "@types/jest": "^30.0.0",
     "@types/js-yaml": "^4.0.9",
     "@types/minimatch": "^5.1.2",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
     "babel-jest": "^30.5.2",
     "babel-plugin-transform-import-meta": "^3.1.0",
