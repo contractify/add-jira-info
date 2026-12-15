@@ -22,6 +22,7 @@
   "author": "Contractify",
   "license": "MIT",
   "overrides": {
+    "glob": "^14.0.9",
     "js-yaml": "^4.3.2"
   },
   "dependencies": {
